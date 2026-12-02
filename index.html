@@ -144,7 +144,7 @@
     .pagination-btn:disabled { opacity: 0.45; cursor: not-allowed; }
   </style>
 </head>
-<body class="">
+<body>
 
   <input type="file" id="fileUploadInput" accept=".xlsx, .xls" style="display: none;" onchange="handleFileUpload(event)">
 
@@ -241,12 +241,12 @@
   <div class="kpi-grid">
     <div class="kpi-card kpi-primary kpi-clickable" onclick="resetAllFilters()" title="Total de ocorrências registradas no período">
       <div class="kpi-title">Total de Ocorrências</div>
-      <div class="kpi-value" id="kpi-total-ocorrencias">84</div>
+      <div class="kpi-value" id="kpi-total-ocorrencias">36.415</div>
       <div class="kpi-sub">Ocorrências auditadas no CCO</div>
     </div>
     <div class="kpi-card kpi-success kpi-clickable" onclick="resetAllFilters()" title="Empenhos únicos de viaturas">
       <div class="kpi-title">Total de Atendimentos</div>
-      <div class="kpi-value" id="kpi-total-atendimentos">104</div>
+      <div class="kpi-value" id="kpi-total-atendimentos">44.555</div>
       <div class="kpi-sub">Empenhos consolidados por viatura</div>
     </div>
     <div class="kpi-card kpi-warning">
@@ -256,18 +256,18 @@
     </div>
     <div class="kpi-card kpi-primary">
       <div class="kpi-title">Viaturas Mobilizadas</div>
-      <div class="kpi-value" id="kpi-viaturas-ativas">21</div>
+      <div class="kpi-value" id="kpi-viaturas-ativas">40</div>
       <div class="kpi-sub">Viaturas ativas no período filtrado</div>
     </div>
     <div class="kpi-card kpi-danger kpi-clickable" id="kpi-top-vtr-card" title="Clique para filtrar a viatura com mais atendimentos">
       <div class="kpi-title">Viatura Mais Acionada</div>
-      <div class="kpi-value" id="kpi-top-viatura">IT-06R</div>
-      <div class="kpi-sub" id="kpi-top-viatura-sub">32 atendimentos no filtro</div>
+      <div class="kpi-value" id="kpi-top-viatura">IT-01</div>
+      <div class="kpi-sub" id="kpi-top-viatura-sub">9.046 atendimentos no filtro</div>
     </div>
     <div class="kpi-card kpi-purple">
       <div class="kpi-title">Rodovia com Maior Demanda</div>
       <div class="kpi-value" id="kpi-top-rodovia" style="font-size: 19px;">PA-150</div>
-      <div class="kpi-sub" id="kpi-top-rodovia-sub">32 ocorrências no filtro</div>
+      <div class="kpi-sub" id="kpi-top-rodovia-sub">18.973 ocorrências no filtro</div>
     </div>
   </div>
 
@@ -284,11 +284,11 @@
       </div>
     </div>
     <div class="summary-strip" id="map-summary-strip">
-      <span>Ocorrências Projetadas: <strong id="map-pontos-count">84 de 84</strong></span>
+      <span>Ocorrências Projetadas: <strong id="map-pontos-count">3.311 de 36.415</strong></span>
       <span>Viatura em Destaque: <strong id="map-vtr-destaque">Todas as viaturas</strong></span>
       <span>Legenda: <strong style="color:var(--danger);">● Sinistros / Vítima</strong> • <strong style="color:var(--warning);">● Manifestações</strong> • <strong style="color:var(--primary);">● Operacionais</strong></span>
     </div>
-    <div id="map" class="map-container leaflet-container leaflet-touch leaflet-fade-anim leaflet-grab leaflet-touch-drag leaflet-touch-zoom" tabindex="0" style="outline-style: none;"><div class="leaflet-pane leaflet-map-pane" style="transform: translate3d(-432px, 471px, 0px);"><div class="leaflet-pane leaflet-tile-pane"><div class="leaflet-layer " style="z-index: 1; opacity: 1;"><div class="leaflet-tile-container leaflet-zoom-animated" style="z-index: 18; transform: translate3d(-3022px, -342px, 0px) scale(2);"></div><div class="leaflet-tile-container leaflet-zoom-animated" style="z-index: 19; transform: translate3d(-1074px, -68px, 0px) scale(1);"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1036/746" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(2172px, -90px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1036/747" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(2428px, -90px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1037/746" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(2172px, 166px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1037/747" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(2428px, 166px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1035/746" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(2172px, -346px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1035/747" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(2428px, -346px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1036/745" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1916px, -90px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1036/748" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(2684px, -90px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1037/745" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1916px, 166px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1037/748" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(2684px, 166px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1038/746" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(2172px, 422px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1038/747" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(2428px, 422px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1035/745" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1916px, -346px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1035/748" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(2684px, -346px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1038/745" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1916px, 422px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1038/748" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(2684px, 422px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1036/744" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1660px, -90px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1036/749" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(2940px, -90px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1037/744" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1660px, 166px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1037/749" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(2940px, 166px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1035/744" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1660px, -346px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1035/749" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(2940px, -346px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1038/744" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1660px, 422px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1038/749" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(2940px, 422px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1036/743" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1404px, -90px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1036/750" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(3196px, -90px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1037/743" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1404px, 166px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1037/750" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(3196px, 166px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1035/743" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1404px, -346px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1035/750" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(3196px, -346px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1038/743" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1404px, 422px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1038/750" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(3196px, 422px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1034/746" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(2172px, -602px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1034/747" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(2428px, -602px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1034/745" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1916px, -602px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1034/748" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(2684px, -602px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1034/744" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1660px, -602px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1034/749" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(2940px, -602px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1034/743" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1404px, -602px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/11/1034/750" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(3196px, -602px, 0px); opacity: 1;"></div></div></div><div class="leaflet-pane leaflet-overlay-pane"><svg pointer-events="none" class="leaflet-zoom-animated" width="2176" height="670" viewBox="251 -527 2176 670" style="transform: translate3d(251px, -527px, 0px);"><g><path class="leaflet-interactive" stroke="#0070C0" stroke-opacity="0.9" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M0 0"></path><path class="leaflet-interactive" stroke="#0284C7" stroke-opacity="0.9" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M1235 143L1225 108L1222 104L1214 84L1200 8L1192 -55L1189 -92L1180 -141L1187 -184"></path><path class="leaflet-interactive" stroke="#0EA5E9" stroke-opacity="0.9" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M1186 -184L1162 -241L1173 -251L1180 -263L1182 -270L1183 -285L1181 -313L1192 -338L1188 -371L1237 -421L1240 -428L1241 -456L1242 -458L1251 -460L1255 -464L1261 -478L1261 -483L1247 -501L1247 -503L1252 -514L1259 -520L1264 -522L1266 -527"></path><path class="leaflet-interactive" stroke="#2563EB" stroke-opacity="0.9" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M0 0"></path><path class="leaflet-interactive" stroke="#4F46E5" stroke-opacity="0.9" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M0 0"></path><path class="leaflet-interactive" stroke="#1E293B" stroke-opacity="0.9" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M0 0"></path><path class="leaflet-interactive" stroke="#FFFFFF" stroke-opacity="1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="#DC2626" fill-opacity="0.9" fill-rule="evenodd" d="M0 0"></path><path class="leaflet-interactive" stroke="#FFFFFF" stroke-opacity="1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="#1E65B5" fill-opacity="0.9" fill-rule="evenodd" d="M0 0"></path><path class="leaflet-interactive" stroke="#FFFFFF" stroke-opacity="1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="#1E65B5" fill-opacity="0.9" fill-rule="evenodd" d="M1195,6a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 "></path><path class="leaflet-interactive" stroke="#FFFFFF" stroke-opacity="1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="#1E65B5" fill-opacity="0.9" fill-rule="evenodd" d="M1181,-325a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 "></path><path class="leaflet-interactive" stroke="#FFFFFF" stroke-opacity="1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="#1E65B5" fill-opacity="0.9" fill-rule="evenodd" d="M0 0"></path><path class="leaflet-interactive" stroke="#FFFFFF" stroke-opacity="1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="#1E65B5" fill-opacity="0.9" fill-rule="evenodd" d="M1158,-237a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 "></path><path class="leaflet-interactive" stroke="#FFFFFF" stroke-opacity="1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="#1E65B5" fill-opacity="0.9" fill-rule="evenodd" d="M1235,-442a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 "></path><path class="leaflet-interactive" stroke="#FFFFFF" stroke-opacity="1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="#1E65B5" fill-opacity="0.9" fill-rule="evenodd" d="M0 0"></path><path class="leaflet-interactive" stroke="#FFFFFF" stroke-opacity="1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="#1E65B5" fill-opacity="0.9" fill-rule="evenodd" d="M0 0"></path><path class="leaflet-interactive" stroke="#FFFFFF" stroke-opacity="1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="#1E65B5" fill-opacity="0.9" fill-rule="evenodd" d="M0 0"></path><path class="leaflet-interactive" stroke="#FFFFFF" stroke-opacity="1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="#1E65B5" fill-opacity="0.9" fill-rule="evenodd" d="M0 0"></path></g></svg></div><div class="leaflet-pane leaflet-shadow-pane"></div><div class="leaflet-pane leaflet-marker-pane"><div class="leaflet-marker-icon marker-cluster marker-cluster-small leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" style="margin-left: -20px; margin-top: -20px; width: 40px; height: 40px; transform: translate3d(1190px, -82px, 0px); z-index: -82; opacity: 1;"><div><span>3</span></div></div><div class="leaflet-marker-icon marker-cluster marker-cluster-small leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" style="margin-left: -20px; margin-top: -20px; width: 40px; height: 40px; transform: translate3d(1185px, -188px, 0px); z-index: -188; opacity: 1;"><div><span>2</span></div></div><div class="leaflet-marker-icon marker-cluster marker-cluster-small leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" style="margin-left: -20px; margin-top: -20px; width: 40px; height: 40px; transform: translate3d(1736px, -761px, 0px); z-index: -761; opacity: 1;"><div><span>8</span></div></div><div class="leaflet-marker-icon marker-cluster marker-cluster-small leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" style="margin-left: -20px; margin-top: -20px; width: 40px; height: 40px; transform: translate3d(1206px, -390px, 0px); z-index: -390; opacity: 1;"><div><span>2</span></div></div><div class="leaflet-marker-icon marker-cluster marker-cluster-small leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" style="margin-left: -20px; margin-top: -20px; width: 40px; height: 40px; transform: translate3d(1259px, -525px, 0px); z-index: -525; opacity: 1;"><div><span>8</span></div></div><div class="leaflet-marker-icon marker-cluster marker-cluster-small leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" style="margin-left: -20px; margin-top: -20px; width: 40px; height: 40px; transform: translate3d(1340px, -725px, 0px); z-index: -725; opacity: 1;"><div><span>4</span></div></div><div class="leaflet-marker-icon marker-cluster marker-cluster-small leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" style="margin-left: -20px; margin-top: -20px; width: 40px; height: 40px; transform: translate3d(1243px, 172px, 0px); z-index: 172; opacity: 1;"><div><span>2</span></div></div><div class="leaflet-marker-icon marker-cluster marker-cluster-small leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" style="margin-left: -20px; margin-top: -20px; width: 40px; height: 40px; transform: translate3d(1791px, -811px, 0px); z-index: -811;"><div><span>2</span></div></div><div class="leaflet-marker-icon marker-cluster marker-cluster-small leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" style="margin-left: -20px; margin-top: -20px; width: 40px; height: 40px; transform: translate3d(1285px, -935px, 0px); z-index: -935;"><div><span>2</span></div></div><div class="leaflet-marker-icon marker-cluster marker-cluster-small leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" style="margin-left: -20px; margin-top: -20px; width: 40px; height: 40px; transform: translate3d(1428px, -800px, 0px); z-index: -800;"><div><span>6</span></div></div></div><div class="leaflet-pane leaflet-tooltip-pane"></div><div class="leaflet-pane leaflet-popup-pane"></div><div class="leaflet-proxy leaflet-zoom-animated" style="transform: translate3d(191216px, 265182px, 0px) scale(1024);"></div></div><div class="leaflet-control-container"><div class="leaflet-top leaflet-left"><div class="leaflet-control-zoom leaflet-bar leaflet-control"><a class="leaflet-control-zoom-in" href="#" title="Zoom in" role="button" aria-label="Zoom in" aria-disabled="false"><span aria-hidden="true">+</span></a><a class="leaflet-control-zoom-out" href="#" title="Zoom out" role="button" aria-label="Zoom out" aria-disabled="false"><span aria-hidden="true">−</span></a></div></div><div class="leaflet-top leaflet-right"><div class="leaflet-control-layers leaflet-control" aria-haspopup="true"><a class="leaflet-control-layers-toggle" href="#" title="Layers" role="button"></a><section class="leaflet-control-layers-list"><div class="leaflet-control-layers-base"><label><span><input type="radio" class="leaflet-control-layers-selector" name="leaflet-base-layers_99" checked="checked"><span> Mapa Rodoviário (Esri Street)</span></span></label><label><span><input type="radio" class="leaflet-control-layers-selector" name="leaflet-base-layers_99"><span> Satélite (Esri World Imagery)</span></span></label><label><span><input type="radio" class="leaflet-control-layers-selector" name="leaflet-base-layers_99"><span> Topográfico (Esri Topo)</span></span></label></div><div class="leaflet-control-layers-separator"></div><div class="leaflet-control-layers-overlays"><label><span><input type="checkbox" class="leaflet-control-layers-selector" checked=""><span> Malha das Rodovias (KMZ)</span></span></label><label><span><input type="checkbox" class="leaflet-control-layers-selector" checked=""><span> Atendimentos das Viaturas</span></span></label></div></section></div></div><div class="leaflet-bottom leaflet-left"></div><div class="leaflet-bottom leaflet-right"><div class="leaflet-control-attribution leaflet-control"><a href="https://leafletjs.com" title="A JavaScript library for interactive maps"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="12" height="8" viewBox="0 0 12 8" class="leaflet-attribution-flag"><path fill="#4C7BE1" d="M0 0h12v4H0z"></path><path fill="#FFD500" d="M0 4h12v3H0z"></path><path fill="#E0BC00" d="M0 7h12v1H0z"></path></svg> Leaflet</a> <span aria-hidden="true">|</span> Tiles © Esri — CCO Rota do Pará</div></div></div></div>
+    <div id="map" class="map-container leaflet-container leaflet-touch leaflet-fade-anim leaflet-grab leaflet-touch-drag leaflet-touch-zoom" tabindex="0"><div class="leaflet-pane leaflet-map-pane" style="transform: translate3d(0px, 0px, 0px);"><div class="leaflet-pane leaflet-tile-pane"><div class="leaflet-layer " style="z-index: 1; opacity: 1;"><div class="leaflet-tile-container leaflet-zoom-animated" style="z-index: 18; transform: translate3d(450px, 63px, 0px) scale(0.5);"></div><div class="leaflet-tile-container leaflet-zoom-animated" style="z-index: 19; transform: translate3d(450px, 63px, 0px) scale(1);"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/7/64/46" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(282px, -84px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/7/65/46" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(282px, 172px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/7/64/45" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(26px, -84px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/7/64/47" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(538px, -84px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/7/65/45" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(26px, 172px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/7/65/47" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(538px, 172px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/7/64/44" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-230px, -84px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/7/64/48" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(794px, -84px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/7/65/44" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-230px, 172px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/7/65/48" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(794px, 172px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/7/66/46" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(282px, 428px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/7/66/47" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(538px, 428px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/7/66/45" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(26px, 428px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/7/66/48" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(794px, 428px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/7/65/49" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1050px, 172px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/7/64/49" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1050px, -84px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/7/66/44" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-230px, 428px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/7/66/49" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1050px, 428px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/7/65/43" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-486px, 172px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/7/65/50" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1306px, 172px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/7/64/43" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-486px, -84px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/7/64/50" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1306px, -84px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/7/66/43" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(-486px, 428px, 0px); opacity: 1;"><img alt="" src="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/7/66/50" class="leaflet-tile leaflet-tile-loaded" style="width: 256px; height: 256px; transform: translate3d(1306px, 428px, 0px); opacity: 1;"></div></div></div><div class="leaflet-pane leaflet-overlay-pane"><svg pointer-events="none" class="leaflet-zoom-animated" width="2176" height="670" viewBox="-181 -56 2176 670" style="transform: translate3d(-181px, -56px, 0px);"><g><path class="leaflet-interactive" stroke="#0070C0" stroke-opacity="0.9" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M876 454L876 447L872 441L875 418L873 406L871 404L870 399L872 391L869 386L870 379L875 366L874 361L876 357L875 336L871 332L871 328L874 323L871 320L876 305L883 298L885 293L883 270L885 264L884 261L886 257L886 251L884 249L883 236L886 229L898 219L903 203"></path><path class="leaflet-interactive" stroke="#0284C7" stroke-opacity="0.9" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M903 203L904 200L898 182L898 169"></path><path class="leaflet-interactive" stroke="#0EA5E9" stroke-opacity="0.9" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M898 169L896 165L898 158L902 152L902 144L900 144L899 141"></path><path class="leaflet-interactive" stroke="#2563EB" stroke-opacity="0.9" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M899 141L914 131"></path><path class="leaflet-interactive" stroke="#4F46E5" stroke-opacity="0.9" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M903 122L909 128L911 128L911 130L914 131"></path><path class="leaflet-interactive" stroke="#1E293B" stroke-opacity="0.9" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M914 131L931 134L943 122L944 111L938 105L938 103"></path></g></svg></div><div class="leaflet-pane leaflet-shadow-pane"></div><div class="leaflet-pane leaflet-marker-pane"><div class="leaflet-marker-icon marker-cluster marker-cluster-large leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" style="margin-left: -20px; margin-top: -20px; width: 40px; height: 40px; transform: translate3d(884px, 276px, 0px); z-index: 276;"><div><span>173</span></div></div><div class="leaflet-marker-icon marker-cluster marker-cluster-large leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" style="margin-left: -20px; margin-top: -20px; width: 40px; height: 40px; transform: translate3d(896px, 206px, 0px); z-index: 206;"><div><span>410</span></div></div><div class="leaflet-marker-icon marker-cluster marker-cluster-large leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" style="margin-left: -20px; margin-top: -20px; width: 40px; height: 40px; transform: translate3d(873px, 420px, 0px); z-index: 420;"><div><span>637</span></div></div><div class="leaflet-marker-icon marker-cluster marker-cluster-large leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" style="margin-left: -20px; margin-top: -20px; width: 40px; height: 40px; transform: translate3d(873px, 369px, 0px); z-index: 369;"><div><span>520</span></div></div><div class="leaflet-marker-icon marker-cluster marker-cluster-large leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" style="margin-left: -20px; margin-top: -20px; width: 40px; height: 40px; transform: translate3d(873px, 319px, 0px); z-index: 319;"><div><span>179</span></div></div><div class="leaflet-marker-icon marker-cluster marker-cluster-large leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" style="margin-left: -20px; margin-top: -20px; width: 40px; height: 40px; transform: translate3d(936px, 125px, 0px); z-index: 125;"><div><span>653</span></div></div><div class="leaflet-marker-icon marker-cluster marker-cluster-large leaflet-zoom-animated leaflet-interactive" tabindex="0" role="button" style="margin-left: -20px; margin-top: -20px; width: 40px; height: 40px; transform: translate3d(905px, 145px, 0px); z-index: 145;"><div><span>739</span></div></div></div><div class="leaflet-pane leaflet-tooltip-pane"></div><div class="leaflet-pane leaflet-popup-pane"></div><div class="leaflet-proxy leaflet-zoom-animated" style="transform: translate3d(11950.6px, 16683.7px, 0px) scale(64);"></div></div><div class="leaflet-control-container"><div class="leaflet-top leaflet-left"><div class="leaflet-control-zoom leaflet-bar leaflet-control"><a class="leaflet-control-zoom-in" href="#" title="Zoom in" role="button" aria-label="Zoom in" aria-disabled="false"><span aria-hidden="true">+</span></a><a class="leaflet-control-zoom-out" href="#" title="Zoom out" role="button" aria-label="Zoom out" aria-disabled="false"><span aria-hidden="true">−</span></a></div></div><div class="leaflet-top leaflet-right"><div class="leaflet-control-layers leaflet-control" aria-haspopup="true"><a class="leaflet-control-layers-toggle" href="#" title="Layers" role="button"></a><section class="leaflet-control-layers-list"><div class="leaflet-control-layers-base"><label><span><input type="radio" class="leaflet-control-layers-selector" name="leaflet-base-layers_99" checked="checked"><span> Mapa Rodoviário (Esri Street)</span></span></label><label><span><input type="radio" class="leaflet-control-layers-selector" name="leaflet-base-layers_99"><span> Satélite (Esri World Imagery)</span></span></label><label><span><input type="radio" class="leaflet-control-layers-selector" name="leaflet-base-layers_99"><span> Topográfico (Esri Topo)</span></span></label></div><div class="leaflet-control-layers-separator"></div><div class="leaflet-control-layers-overlays"><label><span><input type="checkbox" class="leaflet-control-layers-selector" checked=""><span> Malha das Rodovias (KMZ)</span></span></label><label><span><input type="checkbox" class="leaflet-control-layers-selector" checked=""><span> Atendimentos das Viaturas</span></span></label></div></section></div></div><div class="leaflet-bottom leaflet-left"></div><div class="leaflet-bottom leaflet-right"><div class="leaflet-control-attribution leaflet-control"><a href="https://leafletjs.com" title="A JavaScript library for interactive maps"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="12" height="8" viewBox="0 0 12 8" class="leaflet-attribution-flag"><path fill="#4C7BE1" d="M0 0h12v4H0z"></path><path fill="#FFD500" d="M0 4h12v3H0z"></path><path fill="#E0BC00" d="M0 7h12v1H0z"></path></svg> Leaflet</a> <span aria-hidden="true">|</span> Tiles © Esri — CCO Rota do Pará</div></div></div></div>
   </div>
 
   <!-- Grid de Gráficos -->
@@ -329,11 +329,11 @@
           <button class="pill-btn" id="tab-btn-resumo" style="padding: 4px 10px; font-size: 11px;" onclick="setTableViewMode('resumo')">Resumo Consolidado</button>
         </div>
       </div>
-      <span id="tabela-count-label">104 atendimentos filtrados</span>
+      <span id="tabela-count-label">44.555 atendimentos filtrados</span>
     </div>
     <div class="summary-strip" id="tabela-summary-strip">
-      <span>Total de Registros: <strong id="tabela-atend-count">104</strong></span>
-      <span>Viaturas Mobilizadas: <strong id="tabela-vtr-count">21</strong></span>
+      <span>Total de Registros: <strong id="tabela-atend-count">44.555</strong></span>
+      <span>Viaturas Mobilizadas: <strong id="tabela-vtr-count">40</strong></span>
       <span id="tabela-filtro-info">Visualização: <strong>Todos os Atendimentos</strong></span>
     </div>
     <div class="table-scroll">
@@ -352,515 +352,515 @@
           </tr>
         </thead>
         <tbody id="table-viaturas-body"><tr>
-            <td><strong>Conservação de Rotina</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">IT-06R</strong></td>
-            <td><span class="tag-badge info-tag">BS-05</span></td>
-            <td>Inspeção de Tráfego</td>
-            <td><strong>PA-151</strong></td>
-            <td>KM 11.6</td>
-            <td>Conservação de Rotina</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Pneu Furado</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">AC-02</strong></td>
+            <td><strong>Danos ao Patrimônio</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">GL-02</strong></td>
             <td><span class="tag-badge info-tag">BS-02</span></td>
-            <td>Resgate / Ambulância</td>
-            <td><strong>PA-150</strong></td>
-            <td>KM 179.7</td>
-            <td>Pneu Furado</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Veículo Abandonado</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">IT-01</strong></td>
-            <td><span class="tag-badge info-tag">BS-01</span></td>
-            <td>Inspeção de Tráfego</td>
-            <td><strong>PA-150</strong></td>
-            <td>KM 58.8</td>
-            <td>Veículo Abandonado</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Sinistro sem Vítima</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">CM-03</strong></td>
-            <td><span class="tag-badge info-tag">BS-03</span></td>
-            <td>Caminhão Multiuso</td>
-            <td><strong>PA-150</strong></td>
-            <td>KM 315.3</td>
-            <td>Sinistro sem Vítima</td>
-            <td><span class="tag-badge" style="background: #FEE2E2; color: var(--danger); font-weight: 700;">Saída de Pista</span></td>
-          </tr><tr>
-            <td><strong>Sinistro sem Vítima</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">GL-03</strong></td>
-            <td><span class="tag-badge info-tag">BS-03</span></td>
             <td>Guincho Leve</td>
-            <td><strong>PA-150</strong></td>
-            <td>KM 315.3</td>
-            <td>Sinistro sem Vítima</td>
-            <td><span class="tag-badge" style="background: #FEE2E2; color: var(--danger); font-weight: 700;">Saída de Pista</span></td>
-          </tr><tr>
-            <td><strong>Sinistro sem Vítima</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">GP-02</strong></td>
-            <td><span class="tag-badge info-tag">BS-02</span></td>
-            <td>Guincho Pesado</td>
-            <td><strong>PA-150</strong></td>
-            <td>KM 315.3</td>
-            <td>Sinistro sem Vítima</td>
-            <td><span class="tag-badge" style="background: #FEE2E2; color: var(--danger); font-weight: 700;">Saída de Pista</span></td>
-          </tr><tr>
-            <td><strong>Sinistro sem Vítima</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">AC-03</strong></td>
-            <td><span class="tag-badge info-tag">BS-03</span></td>
-            <td>Resgate / Ambulância</td>
-            <td><strong>PA-150</strong></td>
-            <td>KM 315.3</td>
-            <td>Sinistro sem Vítima</td>
-            <td><span class="tag-badge" style="background: #FEE2E2; color: var(--danger); font-weight: 700;">Saída de Pista</span></td>
-          </tr><tr>
-            <td><strong>Sinistro sem Vítima</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">IT-03</strong></td>
-            <td><span class="tag-badge info-tag">BS-03</span></td>
-            <td>Inspeção de Tráfego</td>
-            <td><strong>PA-150</strong></td>
-            <td>KM 315.3</td>
-            <td>Sinistro sem Vítima</td>
-            <td><span class="tag-badge" style="background: #FEE2E2; color: var(--danger); font-weight: 700;">Saída de Pista</span></td>
-          </tr><tr>
-            <td><strong>Pane Mecânica</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">GL-04</strong></td>
-            <td><span class="tag-badge info-tag">BS-04</span></td>
-            <td>Guincho Leve</td>
-            <td><strong>PA-151</strong></td>
-            <td>KM 19.1</td>
-            <td>Pane Mecânica</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Pane Mecânica</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">IT-06R</strong></td>
-            <td><span class="tag-badge info-tag">BS-05</span></td>
-            <td>Inspeção de Tráfego</td>
-            <td><strong>PA-151</strong></td>
-            <td>KM 19.1</td>
-            <td>Pane Mecânica</td>
+            <td><strong>PA-252</strong></td>
+            <td>KM 22.5</td>
+            <td>Danos ao Patrimônio</td>
             <td><span style="color: var(--neutral-muted);">-</span></td>
           </tr><tr>
             <td><strong>Conservação de Rotina</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">IT-06R</strong></td>
-            <td><span class="tag-badge info-tag">BS-05</span></td>
-            <td>Inspeção de Tráfego</td>
-            <td><strong>PA-483</strong></td>
-            <td>KM 18.4</td>
-            <td>Conservação de Rotina</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Pane Mecânica</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">CM-05</strong></td>
-            <td><span class="tag-badge info-tag">BS-05</span></td>
-            <td>Caminhão Multiuso</td>
-            <td><strong>PA-483 - ALÇA VIÁRIA</strong></td>
-            <td>KM 22</td>
-            <td>Pane Mecânica</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Pane Mecânica</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">IT-02</strong></td>
-            <td><span class="tag-badge info-tag">BS-02</span></td>
-            <td>Inspeção de Tráfego</td>
-            <td><strong>PA-150</strong></td>
-            <td>KM 112</td>
-            <td>Pane Mecânica</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Pane Mecânica</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">GP-03R</strong></td>
-            <td><span class="tag-badge info-tag">BS-01</span></td>
-            <td>Guincho Pesado</td>
-            <td><strong>PA-150</strong></td>
-            <td>KM 112</td>
-            <td>Pane Mecânica</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Veículo Abandonado</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">IT-01</strong></td>
-            <td><span class="tag-badge info-tag">BS-01</span></td>
-            <td>Inspeção de Tráfego</td>
-            <td><strong>PA-150</strong></td>
-            <td>KM 79</td>
-            <td>Veículo Abandonado</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Apoio a Sinalização</strong></td>
-            <td>2026-12-01</td>
+            <td>2025-07-01</td>
             <td><strong style="color: var(--primary);">IT-05</strong></td>
             <td><span class="tag-badge info-tag">BS-05</span></td>
             <td>Inspeção de Tráfego</td>
             <td><strong>PA-483 - ALÇA VIÁRIA</strong></td>
-            <td>KM 68.7</td>
-            <td>Apoio a Sinalização</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Pane Mecânica</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">GL-04</strong></td>
-            <td><span class="tag-badge info-tag">BS-04</span></td>
-            <td>Guincho Leve</td>
-            <td><strong>PA-252</strong></td>
-            <td>KM 31.7</td>
-            <td>Pane Mecânica</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Pane Mecânica</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">IT-06R</strong></td>
-            <td><span class="tag-badge info-tag">BS-05</span></td>
-            <td>Inspeção de Tráfego</td>
-            <td><strong>PA-252</strong></td>
-            <td>KM 31.7</td>
-            <td>Pane Mecânica</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Conservação de Rotina</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">IT-06R</strong></td>
-            <td><span class="tag-badge info-tag">BS-05</span></td>
-            <td>Inspeção de Tráfego</td>
-            <td><strong>PA-252</strong></td>
-            <td>KM 30.8</td>
-            <td>Conservação de Rotina</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Manifestações</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">CP-02</strong></td>
-            <td><span class="tag-badge info-tag">BS-02</span></td>
-            <td>Caminhão Pipa</td>
-            <td><strong>PA-150</strong></td>
-            <td>KM 289.1</td>
-            <td>Manifestações</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Manifestações</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">IT-03</strong></td>
-            <td><span class="tag-badge info-tag">BS-03</span></td>
-            <td>Inspeção de Tráfego</td>
-            <td><strong>PA-150</strong></td>
-            <td>KM 289.1</td>
-            <td>Manifestações</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Danos à Roda</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">IT-01</strong></td>
-            <td><span class="tag-badge info-tag">BS-01</span></td>
-            <td>Inspeção de Tráfego</td>
-            <td><strong>PA-150</strong></td>
-            <td>KM 94</td>
-            <td>Danos à Roda</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Conservação de Rotina</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">IT-06R</strong></td>
-            <td><span class="tag-badge info-tag">BS-05</span></td>
-            <td>Inspeção de Tráfego</td>
-            <td><strong>PA-252</strong></td>
-            <td>KM 28.8</td>
-            <td>Conservação de Rotina</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Obra Programada</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">IT-06R</strong></td>
-            <td><span class="tag-badge info-tag">BS-05</span></td>
-            <td>Inspeção de Tráfego</td>
-            <td><strong>PA-252</strong></td>
-            <td>KM 11.8</td>
-            <td>Obra Programada</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Atendimento Clínico</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">AC-05</strong></td>
-            <td><span class="tag-badge info-tag">BS-05</span></td>
-            <td>Resgate / Ambulância</td>
-            <td><strong>PA-483 - ALÇA VIÁRIA</strong></td>
-            <td>KM 22</td>
-            <td>Atendimento Clínico</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Apoio a Sinalização</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">IT-05</strong></td>
-            <td><span class="tag-badge info-tag">BS-05</span></td>
-            <td>Inspeção de Tráfego</td>
-            <td><strong>PA-483 - ALÇA VIÁRIA</strong></td>
-            <td>KM 68.7</td>
-            <td>Apoio a Sinalização</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Conservação de Rotina</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">IT-06R</strong></td>
-            <td><span class="tag-badge info-tag">BS-05</span></td>
-            <td>Inspeção de Tráfego</td>
-            <td><strong>PA-252</strong></td>
-            <td>KM 4.5</td>
+            <td>KM 44.6</td>
             <td>Conservação de Rotina</td>
             <td><span style="color: var(--neutral-muted);">-</span></td>
           </tr><tr>
             <td><strong>Animal Morto em Rodovia</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">IT-06R</strong></td>
-            <td><span class="tag-badge info-tag">BS-05</span></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">IT-01</strong></td>
+            <td><span class="tag-badge info-tag">BS-01</span></td>
             <td>Inspeção de Tráfego</td>
-            <td><strong>PA-475</strong></td>
-            <td>KM 34.8</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 12.3</td>
             <td>Animal Morto em Rodovia</td>
             <td><span style="color: var(--neutral-muted);">-</span></td>
           </tr><tr>
             <td><strong>Conservação de Rotina</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">IT-01</strong></td>
-            <td><span class="tag-badge info-tag">BS-01</span></td>
-            <td>Inspeção de Tráfego</td>
-            <td><strong>PA-150</strong></td>
-            <td>KM 103</td>
-            <td>Conservação de Rotina</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Pane Mecânica</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">GP-02</strong></td>
-            <td><span class="tag-badge info-tag">BS-02</span></td>
-            <td>Guincho Pesado</td>
-            <td><strong>PA-475</strong></td>
-            <td>KM 27.2</td>
-            <td>Pane Mecânica</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Pane Mecânica</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">IT-06R</strong></td>
-            <td><span class="tag-badge info-tag">BS-05</span></td>
-            <td>Inspeção de Tráfego</td>
-            <td><strong>PA-475</strong></td>
-            <td>KM 27.2</td>
-            <td>Pane Mecânica</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Conservação de Rotina</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">IT-01</strong></td>
-            <td><span class="tag-badge info-tag">BS-01</span></td>
-            <td>Inspeção de Tráfego</td>
-            <td><strong>PA-150</strong></td>
-            <td>KM 100</td>
-            <td>Conservação de Rotina</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Pane Mecânica</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">GL-05</strong></td>
-            <td><span class="tag-badge info-tag">BS-05</span></td>
-            <td>Guincho Leve</td>
-            <td><strong>PA-483 - ALÇA VIÁRIA</strong></td>
-            <td>KM 22</td>
-            <td>Pane Mecânica</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Apoio Operacional</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">IT-02</strong></td>
-            <td><span class="tag-badge info-tag">BS-02</span></td>
-            <td>Inspeção de Tráfego</td>
-            <td><strong>PA-150</strong></td>
-            <td>KM 178</td>
-            <td>Apoio Operacional</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Pane Mecânica</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">IT-02</strong></td>
-            <td><span class="tag-badge info-tag">BS-02</span></td>
-            <td>Inspeção de Tráfego</td>
-            <td><strong>PA-150</strong></td>
-            <td>KM 112.2</td>
-            <td>Pane Mecânica</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Pane Mecânica</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">CM-02</strong></td>
-            <td><span class="tag-badge info-tag">BS-02</span></td>
-            <td>Caminhão Multiuso</td>
-            <td><strong>PA-150</strong></td>
-            <td>KM 112.2</td>
-            <td>Pane Mecânica</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Danos à Roda</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">IT-05</strong></td>
-            <td><span class="tag-badge info-tag">BS-05</span></td>
-            <td>Inspeção de Tráfego</td>
-            <td><strong>PA-483 - ALÇA VIÁRIA</strong></td>
-            <td>KM 27.8</td>
-            <td>Danos à Roda</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Pane seca</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">IT-06R</strong></td>
-            <td><span class="tag-badge info-tag">BS-05</span></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">IT-04</strong></td>
+            <td><span class="tag-badge info-tag">BS-04</span></td>
             <td>Inspeção de Tráfego</td>
             <td><strong>PA-483</strong></td>
-            <td>KM 17.7</td>
-            <td>Pane seca</td>
+            <td>KM 3.007</td>
+            <td>Conservação de Rotina</td>
             <td><span style="color: var(--neutral-muted);">-</span></td>
           </tr><tr>
-            <td><strong>Apoio Operacional</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">IT-03</strong></td>
-            <td><span class="tag-badge info-tag">BS-03</span></td>
-            <td>Inspeção de Tráfego</td>
-            <td><strong>PA-150</strong></td>
-            <td>KM 293.7</td>
-            <td>Apoio Operacional</td>
-            <td><span style="color: var(--neutral-muted);">-</span></td>
-          </tr><tr>
-            <td><strong>Sinistro com Vítima Fatal</strong></td>
-            <td>2026-12-01</td>
+            <td><strong>Pane Mecânica</strong></td>
+            <td>2025-07-01</td>
             <td><strong style="color: var(--primary);">IT-01</strong></td>
             <td><span class="tag-badge info-tag">BS-01</span></td>
             <td>Inspeção de Tráfego</td>
             <td><strong>PA-150</strong></td>
-            <td>KM 91.9</td>
-            <td>Sinistro com Vítima Fatal</td>
-            <td><span class="tag-badge" style="background: #FEE2E2; color: var(--danger); font-weight: 700;">Colisão - Frontal</span></td>
+            <td>KM 98</td>
+            <td>Pane Mecânica</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
           </tr><tr>
-            <td><strong>Sinistro com Vítima Fatal</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">CP-01</strong></td>
+            <td><strong>Pane Mecânica</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">GP-01</strong></td>
             <td><span class="tag-badge info-tag">BS-01</span></td>
-            <td>Caminhão Pipa</td>
+            <td>Guincho Pesado</td>
             <td><strong>PA-150</strong></td>
-            <td>KM 91.9</td>
-            <td>Sinistro com Vítima Fatal</td>
-            <td><span class="tag-badge" style="background: #FEE2E2; color: var(--danger); font-weight: 700;">Colisão - Frontal</span></td>
+            <td>KM 98</td>
+            <td>Pane Mecânica</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
           </tr><tr>
-            <td><strong>Sinistro com Vítima Fatal</strong></td>
-            <td>2026-12-01</td>
+            <td><strong>Pane Mecânica</strong></td>
+            <td>2025-07-01</td>
             <td><strong style="color: var(--primary);">AC-01</strong></td>
             <td><span class="tag-badge info-tag">BS-01</span></td>
             <td>Resgate / Ambulância</td>
             <td><strong>PA-150</strong></td>
-            <td>KM 91.9</td>
-            <td>Sinistro com Vítima Fatal</td>
-            <td><span class="tag-badge" style="background: #FEE2E2; color: var(--danger); font-weight: 700;">Colisão - Frontal</span></td>
-          </tr><tr>
-            <td><strong>Pane Mecânica</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">GL-05</strong></td>
-            <td><span class="tag-badge info-tag">BS-05</span></td>
-            <td>Guincho Leve</td>
-            <td><strong>PA-483 - ALÇA VIÁRIA</strong></td>
-            <td>KM 22</td>
+            <td>KM 98</td>
             <td>Pane Mecânica</td>
             <td><span style="color: var(--neutral-muted);">-</span></td>
           </tr><tr>
-            <td><strong>Incêndio em Vegetação</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">CP-04</strong></td>
+            <td><strong>Animal Morto em Rodovia</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">IT-04</strong></td>
             <td><span class="tag-badge info-tag">BS-04</span></td>
-            <td>Caminhão Pipa</td>
-            <td><strong>PA-475</strong></td>
-            <td>KM 33.3</td>
-            <td>Incêndio em Vegetação</td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-151</strong></td>
+            <td>KM 9.9</td>
+            <td>Animal Morto em Rodovia</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Obra Emergencial</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">IT-04</strong></td>
+            <td><span class="tag-badge info-tag">BS-04</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-151</strong></td>
+            <td>KM 6</td>
+            <td>Obra Emergencial</td>
             <td><span style="color: var(--neutral-muted);">-</span></td>
           </tr><tr>
             <td><strong>Conservação de Rotina</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">IT-06R</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">IT-05</strong></td>
             <td><span class="tag-badge info-tag">BS-05</span></td>
             <td>Inspeção de Tráfego</td>
-            <td><strong>PA-252</strong></td>
-            <td>KM 35.8</td>
+            <td><strong>PA-483 - ALÇA VIÁRIA</strong></td>
+            <td>KM 34.2</td>
             <td>Conservação de Rotina</td>
             <td><span style="color: var(--neutral-muted);">-</span></td>
           </tr><tr>
-            <td><strong>Pane Mecânica</strong></td>
-            <td>2026-12-01</td>
+            <td><strong>Conservação de Rotina</strong></td>
+            <td>2025-07-01</td>
             <td><strong style="color: var(--primary);">IT-05</strong></td>
             <td><span class="tag-badge info-tag">BS-05</span></td>
             <td>Inspeção de Tráfego</td>
             <td><strong>PA-483 - ALÇA VIÁRIA</strong></td>
-            <td>KM 25.1</td>
-            <td>Pane Mecânica</td>
+            <td>KM 63</td>
+            <td>Conservação de Rotina</td>
             <td><span style="color: var(--neutral-muted);">-</span></td>
           </tr><tr>
-            <td><strong>Pane Mecânica</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">AC-05</strong></td>
-            <td><span class="tag-badge info-tag">BS-05</span></td>
-            <td>Resgate / Ambulância</td>
-            <td><strong>PA-483 - ALÇA VIÁRIA</strong></td>
-            <td>KM 25.1</td>
-            <td>Pane Mecânica</td>
+            <td><strong>Objeto na Pista</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">IT-01</strong></td>
+            <td><span class="tag-badge info-tag">BS-01</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 17.8</td>
+            <td>Objeto na Pista</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Animal Morto em Rodovia</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">IT-01</strong></td>
+            <td><span class="tag-badge info-tag">BS-01</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 10.9</td>
+            <td>Animal Morto em Rodovia</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Objeto na Pista</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">IT-01</strong></td>
+            <td><span class="tag-badge info-tag">BS-01</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 1.9</td>
+            <td>Objeto na Pista</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Afugentamento de Animal</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">IT-01</strong></td>
+            <td><span class="tag-badge info-tag">BS-01</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 5.8</td>
+            <td>Afugentamento de Animal</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Objeto na Pista</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">IT-01</strong></td>
+            <td><span class="tag-badge info-tag">BS-01</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 9.7</td>
+            <td>Objeto na Pista</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Objeto na Pista</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">IT-01</strong></td>
+            <td><span class="tag-badge info-tag">BS-01</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 13.6</td>
+            <td>Objeto na Pista</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Objeto na Pista</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">IT-01</strong></td>
+            <td><span class="tag-badge info-tag">BS-01</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 21.2</td>
+            <td>Objeto na Pista</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Objeto na Pista</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">IT-01</strong></td>
+            <td><span class="tag-badge info-tag">BS-01</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 22.7</td>
+            <td>Objeto na Pista</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Animal Morto em Rodovia</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">IT-01</strong></td>
+            <td><span class="tag-badge info-tag">BS-01</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 75.2</td>
+            <td>Animal Morto em Rodovia</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Objeto na Pista</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">IT-01</strong></td>
+            <td><span class="tag-badge info-tag">BS-01</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 54.3</td>
+            <td>Objeto na Pista</td>
             <td><span style="color: var(--neutral-muted);">-</span></td>
           </tr><tr>
             <td><strong>Pane Elétrica</strong></td>
-            <td>2026-12-01</td>
+            <td>2025-07-01</td>
             <td><strong style="color: var(--primary);">GP-02</strong></td>
             <td><span class="tag-badge info-tag">BS-02</span></td>
             <td>Guincho Pesado</td>
-            <td><strong>PA-252</strong></td>
-            <td>KM 32.7</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 58</td>
             <td>Pane Elétrica</td>
             <td><span style="color: var(--neutral-muted);">-</span></td>
           </tr><tr>
-            <td><strong>Pane Elétrica</strong></td>
-            <td>2026-12-01</td>
-            <td><strong style="color: var(--primary);">IT-06R</strong></td>
+            <td><strong>Objeto na Pista</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">IT-01</strong></td>
+            <td><span class="tag-badge info-tag">BS-01</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 85.5</td>
+            <td>Objeto na Pista</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Objeto na Pista</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">IT-01</strong></td>
+            <td><span class="tag-badge info-tag">BS-01</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 106.8</td>
+            <td>Objeto na Pista</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Objeto na Pista</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">IT-01</strong></td>
+            <td><span class="tag-badge info-tag">BS-01</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 19.8</td>
+            <td>Objeto na Pista</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Objeto na Pista</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">IT-01</strong></td>
+            <td><span class="tag-badge info-tag">BS-01</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 108.1</td>
+            <td>Objeto na Pista</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Objeto na Pista</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">IT-01</strong></td>
+            <td><span class="tag-badge info-tag">BS-01</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 109.7</td>
+            <td>Objeto na Pista</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Objeto na Pista</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">IT-01</strong></td>
+            <td><span class="tag-badge info-tag">BS-01</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 66.3</td>
+            <td>Objeto na Pista</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Pane Mecânica</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">IT-01</strong></td>
+            <td><span class="tag-badge info-tag">BS-01</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 52.8</td>
+            <td>Pane Mecânica</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Pane Mecânica</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">GP-01</strong></td>
+            <td><span class="tag-badge info-tag">BS-01</span></td>
+            <td>Guincho Pesado</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 52.8</td>
+            <td>Pane Mecânica</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Pane Mecânica</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">AC-01</strong></td>
+            <td><span class="tag-badge info-tag">BS-01</span></td>
+            <td>Resgate / Ambulância</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 52.8</td>
+            <td>Pane Mecânica</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Pane Mecânica</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">IT-01</strong></td>
+            <td><span class="tag-badge info-tag">BS-01</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 52.8</td>
+            <td>Pane Mecânica</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Pane Mecânica</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">GP-01</strong></td>
+            <td><span class="tag-badge info-tag">BS-01</span></td>
+            <td>Guincho Pesado</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 52.8</td>
+            <td>Pane Mecânica</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Pane Mecânica</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">AC-01</strong></td>
+            <td><span class="tag-badge info-tag">BS-01</span></td>
+            <td>Resgate / Ambulância</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 52.8</td>
+            <td>Pane Mecânica</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Apoio Operacional</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">GL-01</strong></td>
+            <td><span class="tag-badge info-tag">BS-01</span></td>
+            <td>Guincho Leve</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 115.5</td>
+            <td>Apoio Operacional</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Apoio Operacional</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">GL-02</strong></td>
+            <td><span class="tag-badge info-tag">BS-02</span></td>
+            <td>Guincho Leve</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 115.5</td>
+            <td>Apoio Operacional</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Objeto na Pista</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">IT-01</strong></td>
+            <td><span class="tag-badge info-tag">BS-01</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 25.9</td>
+            <td>Objeto na Pista</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Animal Morto em Rodovia</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">IT-05</strong></td>
+            <td><span class="tag-badge info-tag">BS-05</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-151</strong></td>
+            <td>KM 4.8</td>
+            <td>Animal Morto em Rodovia</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Conservação de Rotina</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">IT-05</strong></td>
             <td><span class="tag-badge info-tag">BS-05</span></td>
             <td>Inspeção de Tráfego</td>
             <td><strong>PA-252</strong></td>
-            <td>KM 32.7</td>
-            <td>Pane Elétrica</td>
+            <td>KM 37.5</td>
+            <td>Conservação de Rotina</td>
             <td><span style="color: var(--neutral-muted);">-</span></td>
           </tr><tr>
-            <td><strong>Apoio a Sinalização</strong></td>
-            <td>2026-12-01</td>
+            <td><strong>Danos Materiais</strong></td>
+            <td>2025-07-01</td>
+            <td><strong style="color: var(--primary);">IT-05</strong></td>
+            <td><span class="tag-badge info-tag">BS-05</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-252</strong></td>
+            <td>KM 31.4</td>
+            <td>Danos Materiais</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Animal Morto em Rodovia</strong></td>
+            <td>2025-07-02</td>
+            <td><strong style="color: var(--primary);">IT-05</strong></td>
+            <td><span class="tag-badge info-tag">BS-05</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-151</strong></td>
+            <td>KM 19.2</td>
+            <td>Animal Morto em Rodovia</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Animal Morto em Rodovia</strong></td>
+            <td>2025-07-02</td>
+            <td><strong style="color: var(--primary);">IT-04</strong></td>
+            <td><span class="tag-badge info-tag">BS-04</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-475</strong></td>
+            <td>KM 10.9</td>
+            <td>Animal Morto em Rodovia</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Conservação de Rotina</strong></td>
+            <td>2025-07-02</td>
+            <td><strong style="color: var(--primary);">IT-04</strong></td>
+            <td><span class="tag-badge info-tag">BS-04</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-475</strong></td>
+            <td>KM 24.2</td>
+            <td>Conservação de Rotina</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Pneu Furado</strong></td>
+            <td>2025-07-02</td>
+            <td><strong style="color: var(--primary);">GL-04</strong></td>
+            <td><span class="tag-badge info-tag">BS-04</span></td>
+            <td>Guincho Leve</td>
+            <td><strong>PA-475</strong></td>
+            <td>KM 10.9</td>
+            <td>Pneu Furado</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Pane Mecânica</strong></td>
+            <td>2025-07-02</td>
+            <td><strong style="color: var(--primary);">IT-01</strong></td>
+            <td><span class="tag-badge info-tag">BS-01</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 60.6</td>
+            <td>Pane Mecânica</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Pane Mecânica</strong></td>
+            <td>2025-07-02</td>
+            <td><strong style="color: var(--primary);">GP-01</strong></td>
+            <td><span class="tag-badge info-tag">BS-01</span></td>
+            <td>Guincho Pesado</td>
+            <td><strong>PA-150</strong></td>
+            <td>KM 60.6</td>
+            <td>Pane Mecânica</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Objeto na Pista</strong></td>
+            <td>2025-07-02</td>
+            <td><strong style="color: var(--primary);">IT-05</strong></td>
+            <td><span class="tag-badge info-tag">BS-05</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-252</strong></td>
+            <td>KM 35</td>
+            <td>Objeto na Pista</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Objeto na Pista</strong></td>
+            <td>2025-07-02</td>
             <td><strong style="color: var(--primary);">IT-05</strong></td>
             <td><span class="tag-badge info-tag">BS-05</span></td>
             <td>Inspeção de Tráfego</td>
             <td><strong>PA-483 - ALÇA VIÁRIA</strong></td>
-            <td>KM 68.7</td>
-            <td>Apoio a Sinalização</td>
+            <td>KM 3</td>
+            <td>Objeto na Pista</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Manifestações</strong></td>
+            <td>2025-07-02</td>
+            <td><strong style="color: var(--primary);">IT-05</strong></td>
+            <td><span class="tag-badge info-tag">BS-05</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-483 - ALÇA VIÁRIA</strong></td>
+            <td>KM 23</td>
+            <td>Manifestações</td>
+            <td><span style="color: var(--neutral-muted);">-</span></td>
+          </tr><tr>
+            <td><strong>Objeto na Pista</strong></td>
+            <td>2025-07-02</td>
+            <td><strong style="color: var(--primary);">IT-05</strong></td>
+            <td><span class="tag-badge info-tag">BS-05</span></td>
+            <td>Inspeção de Tráfego</td>
+            <td><strong>PA-483 - ALÇA VIÁRIA</strong></td>
+            <td>KM 6</td>
+            <td>Objeto na Pista</td>
             <td><span style="color: var(--neutral-muted);">-</span></td>
           </tr></tbody>
       </table>
     </div>
 
     <div id="tabela-pagination" style="display: flex; justify-content: space-between; align-items: center; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--neutral-border); flex-wrap: wrap; gap: 10px;">
-      <span id="tabela-pagination-info" style="font-size: 12px; color: var(--neutral-muted); font-weight: 600;">Exibindo 1 a 50 de 104 atendimentos</span>
+      <span id="tabela-pagination-info" style="font-size: 12px; color: var(--neutral-muted); font-weight: 600;">Exibindo 1 a 50 de 44.555 atendimentos</span>
       <div style="display: flex; gap: 8px; align-items: center;">
         <button class="pagination-btn" id="btn-page-first" onclick="goToTablePage(1)" title="Primeira Página" disabled="">«</button>
         <button class="pagination-btn" id="btn-page-prev" onclick="changeTablePage(-1)" disabled="">Anterior</button>
-        <span id="tabela-page-num" style="font-size: 12px; font-weight: 700; color: var(--dark);">Página 1 de 3</span>
+        <span id="tabela-page-num" style="font-size: 12px; font-weight: 700; color: var(--dark);">Página 1 de 892</span>
         <button class="pagination-btn" id="btn-page-next" onclick="changeTablePage(1)">Próxima</button>
         <button class="pagination-btn" id="btn-page-last" onclick="goToTableLastPage()" title="Última Página">»</button>
       </div>
